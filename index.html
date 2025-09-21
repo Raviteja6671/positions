@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BR Architects</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f9f9f9;
+            color: #222;
+        }
+        /* Header with position absolute for overlay text */
+        .main-header {
+            position: relative;
+            width: 100vw;
+            height: 320px;
+            background: url('https://mir-s3-cdn-cf.behance.net/project_modules/fs/68f9a0188402429.659be70a00919.jpg') center/cover no-repeat;
+        }
+        .header-title {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 2.7rem;
+            letter-spacing: 3px;
+            background: rgba(0,0,0,0.36);
+            padding: 18px 42px;
+            border-radius: 7px;
+        }
+        /* Projects Grid */
+        .projects-section {
+            max-width: 1080px;
+            margin: 50px auto 0;
+            padding: 0 20px;
+        }
+        .section-title {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 28px;
+            letter-spacing: 2px;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 30px;
+        }
+        .project-card {
+            position: relative;
+            box-shadow: 0 2px 18px #bdbdbd39;
+            border-radius: 7px;
+            overflow: hidden;
+            background: #fff;
+        }
+        .project-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .project-label {
+            position: absolute;
+            top: 14px;
+            left: 18px;
+            background: rgba(0,0,0,0.74);
+            color: #fff;
+            font-size: 1.09rem;
+            padding: 6px 14px;
+            border-radius: 4px;
+        }
+        /* About & Team */
+        .about-section {
+            max-width: 880px;
+            margin: 56px auto 0;
+            padding: 0 18px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px #e2e2e221;
+        }
+        .about-title {
+            margin: 0;
+            font-size: 1.28rem;
+            font-weight: 600;
+            color: #1e3d59;
+            letter-spacing: 1px;
+            padding: 28px 0 0;
+        }
+        .about-desc {
+            font-size: 1.06rem;
+            color: #343434;
+            margin: 20px 0 32px;
+            line-height: 1.7;
+        }
+        .team-title {
+            font-size: 1.16rem;
+            font-weight: 600;
+            color: #1e3d59;
+            margin-top: 30px;
+            margin-bottom: 17px;
+        }
+        .team-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 34px;
+        }
+        .team-member {
+            position: relative;
+            flex: 1 1 190px;
+            min-width: 190px;
+            max-width: 220px;
+            background: #f3f3f3;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 1px 8px #e2e2e279;
+            overflow: hidden;
+            text-align: center;
+        }
+        .member-img {
+            width: 100%;
+            height: 130px;
+            background: #ddd;
+            object-fit: cover;
+        }
+        .member-name {
+            margin: 13px 0 4px;
+            font-size: 1.09rem;
+            font-weight: 600;
+        }
+        .member-role {
+            font-size: 1.01rem;
+            color: #396eb0;
+            margin-bottom: 6px;
+        }
+        .member-desc {
+            font-size: 0.97rem;
+            color: #555;
+            padding: 0 12px 19px;
+        }
+        /* Contact section */
+        .contact-section {
+            max-width: 680px;
+            margin: 62px auto 40px;
+            background: #fff;
+            border-radius: 8px;
+            padding: 30px 18px 28px;
+            box-shadow: 0 2px 10px #e2e2e221;
+            text-align: center;
+        }
+        .contact-title {
+            font-size: 1.38rem;
+            color: #234b6c;
+            font-weight: 600;
+            margin-bottom: 13px;
+        }
+        @media (max-width: 900px) {
+            .projects-section { padding: 0 4px; }
+            .about-section, .contact-section { padding: 0 5px; }
+            .team-list { gap: 18px; }
+        }
+        @media (max-width: 600px) {
+            .main-header { height: 180px; }
+            .header-title { font-size: 1.3rem; padding: 9px 15px; }
+            .projects-grid { gap: 14px; }
+            .project-card img { height: 105px; }
+            .team-list { flex-direction: column; gap: 12px;}
+            .team-member { max-width: 98vw; min-width: auto; }
+            .member-img { height: 90px;}
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="main-header">
+        <div class="header-title">BR Architects</div>
+    </div>
+    <!-- Projects Section -->
+    <section class="projects-section">
+        <div class="section-title">Projects</div>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="https://olympiangardenbuildings.co.uk/wp-content/webp-express/webp-images/uploads/2022/10/GardenPod_Aug2023_1lr.jpg.webp" alt="Summer House">
+                <div class="project-label">Summer House</div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.pexels.com/photos/5389185/pexels-photo-5389185.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260" alt="Brick House">
+                <div class="project-label">Brick House</div>
+            </div>
+            <div class="project-card">
+                <img src="https://i.pinimg.com/originals/4a/3e/b7/4a3eb7a8891831c3ac731261c6c43bd0.jpg" alt="Renovated">
+                <div class="project-label">Renovated</div>
+            </div>
+            <div class="project-card">
+                <img src="https://i.pinimg.com/originals/3d/ca/de/3dcade132af49e65c546d1af4682cb40.jpg" alt="Barn House">
+                <div class="project-label">Barn House</div>
+            </div>
+            <div class="project-card">
+                <img src="https://www.reviewjournal.com/wp-content/uploads/2023/05/17803312_web1_Summer-House_Exterior.jpg?crop=1&is-pending-load=1" alt="Summer House">
+                <div class="project-label">Summer House</div>
+            </div>
+            <div class="project-card">
+                <img src="https://i.pinimg.com/originals/eb/24/a5/eb24a5a3fa234b7f9b5b94e520f7631d.jpg" alt="Brick House">
+                <div class="project-label">Brick House</div>
+            </div>
+            <div class="project-card">
+                <img src="http://www.contemporist.com/wp-content/uploads/2016/10/renovations_241016_01-800x500.jpg" alt="Renovated">
+                <div class="project-label">Renovated</div>
+            </div>
+            <div class="project-card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.LqxgMMT6y7cEiYrPujNB3QHaE7?pid=Api&P=0&h=180" alt="Barn House">
+                <div class="project-label">Barn House</div>
+            </div>
+        </div>
+    </section>
+    <!-- About & Team Section -->
+    <section class="about-section">
+        <div class="about-title">About</div>
+        <div class="about-desc">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint
+            occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+            laboris nisi ut aliquip ex ea commodo consequat.
+        </div>
+        <div class="team-title">Our Team</div>
+        <div class="team-list">
+            <div class="team-member">
+                <img class="member-img" src="http://static1.squarespace.com/static/569591ff0ab3771dba3f1ec6/t/625edb8972f8611064ac3121/1650383757618/JD+Solo+by+Todd+V+Wolfson.jpg?format=1500w" alt="John Doe">
+                <div class="member-name">John Doe</div>
+                <div class="member-role">CEO &amp; Founder</div>
+                <div class="member-desc">Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</div>
+            </div>
+            <div class="team-member">
+                <img class="member-img" src="https://nmu.edu/faculty/sites/faculty/files/personnel/image/Michael_Joy_370.jpg" alt="Jane Doe">
+                <div class="member-name">mickel joy</div>
+                <div class="member-role">Architect</div>
+                <div class="member-desc">Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</div>
+            </div>
+            <div class="team-member">
+                <img class="member-img" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Mike Ross">
+                <div class="member-name">Mike Ross</div>
+                <div class="member-role">Architect</div>
+                <div class="member-desc">Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</div>
+            </div>
+            <div class="team-member">
+                <img class="member-img" src="https://www.thecopticcenter.org/wp-content/uploads/Michael-Joy-Stauffer.jpg" alt="Dan Star">
+                <div class="member-name">Dan Star</div>
+                <div class="member-role">Architect</div>
+                <div class="member-desc">Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="contact-title">Contact</div>
+        <div class="about-desc">
+            Lets get in touch and talk about your next project.
+        </div>
+        <img src="https://www.w3schools.com/w3images/map.jpg" alt="" height="100%" width="100%">
+    </section>
+</body>
+</html>
